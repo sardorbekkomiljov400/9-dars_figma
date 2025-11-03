@@ -1,0 +1,13 @@
+    .bg-dark-gray {
+            background-color: #262626;
+        }
+        .bg-gradient-mushroom {
+            background: linear-gradient(135deg, rgba(162, 58, 222, 0.8) 0%, rgba(59, 130, 246, 0.8) 100%);
+        }
+        .text-gradient {
+            background: linear-gradient(90deg, #A23ADE 0%, #3B82F6 100%);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            background-clip: text;
+            color: transparent;
+        }
